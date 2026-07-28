@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>تسجيل الدخول</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div style="width:350px;margin:100px auto;text-align:center;">
+    <h2>تسجيل الدخول</h2>
+
+    <form>
+        <input type="text" placeholder="اسم المستخدم"
+        style="width:100%;padding:10px;margin:10px 0;">
+
+        <input type="password" placeholder="كلمة المرور"
+        style="width:100%;padding:10px;margin:10px 0;">
+
+        <button
+        style="width:100%;padding:10px;background:#d7263d;color:white;border:none;border-radius:5px;">
+            دخول
+        </button>
+    </form>
+
+    <br>
+    <a href="{{ url_for('home') }}">العودة للرئيسية</a>
+</div>
+
+</body>
+</html>

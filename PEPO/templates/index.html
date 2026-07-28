@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PEPO | Luxury Fashion</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/style.css') }}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+PEPO
+
+</div>
+
+<ul>
+
+<li><a href="#">الرئيسية</a></li>
+
+<li><a href="#">الرجال</a></li>
+
+<li><a href="#">النساء</a></li>
+
+<li><a href="#">الأحذية</a></li>
+
+<li><a href="#">الحقائب</a></li>
+
+<li><a href="#">تواصل</a></li>
+
+</ul>
+
+<div class="icons">
+    <a href="{{ url_for('search') }}">
+    <i class="fa-solid fa-magnifying-glass"></i>
+</a>
+
+    <a href="{{ url_for('login') }}">
+    <i class="fa-regular fa-user"></i>
+</a>
+
+    <a href="{{ url_for('cart') }}">
+        <i class="fa-solid fa-cart-shopping"></i>
+    </a>
+
+    
+</div>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="overlay"></div>
+
+<img src="{{ url_for('static', filename='images/hero.jpg') }}">
+
+<div class="hero-content">
+
+<span>LUXURY FASHION</span>
+
+<h1>PEPO</h1>
+
+<h2>اكتشف الفخامة بأدق التفاصيل</h2>
+
+<p>
+
+مجموعة حصرية من الملابس والأحذية والحقائب
+بتصاميم راقية وجودة استثنائية.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#" class="btn">استكشف المجموعة</a>
+
+<a href="#" class="btn2">
+
+<i class="fa-solid fa-play"></i>
+
+شاهد الفيديو
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+<!-- ================= Products ================= -->
+
+<section class="products">
+
+    <div class="section-title">
+
+        <h2>المنتجات المميزة</h2>
+
+        <p>منتجات مختارة بعناية لتناسب ذوقك</p>
+
+    </div>
+
+    <div class="products-grid">
+
+        <!-- Product 1 -->
+        <div class="product-card">
+            
+
+
+            <span class="badge">NEW</span>
+            <img src="{{ url_for('static', filename='images/product1.jpg') }}">
+            <div class="product-info">
+                <h3>بدلة رجالية فاخرة</h3>
+                <div class="stars">★★★★★</div>
+                <div class="price">$240</div>
+                <button>إضافة إلى السلة</button>
+            </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+                    
+    
+
+            <span class="badge sale">SALE</span>
+            <img src="{{ url_for('static', filename='images/product2.jpg') }}">
+            <div class="product-info">
+                <h3>فستان نسائي أنيق</h3>
+                <div class="stars">★★★★★</div>
+                <div class="price">$180</div>
+                <button>إضافة إلى السلة</button>
+            </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/product3.jpg') }}">
+            <div class="product-info">
+                <h3>حقيبة نسائية فاخرة</h3>
+                <div class="stars">★★★★★</div>
+                <div class="price">$160</div>
+                <button>إضافة إلى السلة</button>
+            </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/product4.jpg') }}">
+            <div class="product-info">                <h3>حذاء جلد فاخر</h3>
+                <div class="stars">★★★★★</div>
+                <div class="price">$130</div>
+                <button>إضافة إلى السلة</button>
+            </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/product5.jpg') }}">
+            <div class="product-info">
+                <h3>ساعة رجالية راقية</h3>
+                <div class="stars">★★★★★</div>
+                <div class="price">$220</div>
+                <button>إضافة إلى السلة</button>
+            </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/product6.jpg') }}">
+            <div class="product-info">
+                <h3>نظارات رجالية فاخرة</h3>
+                <div class="stars">★★★★★</div>
+                <div class="price">$90</div>
+                <button>إضافة إلى السلة</button>
+            </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/product7.jpg') }}">
+            <div class="product-info">
+                <h3>جاكيت شتوي فاخر</h3>
+                <div class="stars">★★★★★</div>
+                <div class="price">$150</div>
+                <button>إضافة إلى السلة</button>
+            </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card">
+            <img src="{{ url_for('static', filename='images/product8.jpg') }}">
+            <div class="product-info">
+                <h3>سنيكرز أبيض</h3>
+                <div class="stars">★★★★★</div>
+                <div class="price">$110</div>
+                <button>إضافة إلى السلة</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<section class="offer">
+    <div class="offer-content">
+        <span class="offer-tag">عرض حصري</span>
+
+        <h2>خصم يصل إلى <span>50%</span></h2>
+
+        <p>
+            استمتع بأفضل العروض على أحدث الملابس والأحذية والحقائب
+            لفترة محدودة فقط.
+        </p>
+
+        <a href="#" class="btn">تسوق الآن</a>
+    </div>
+</section>
+<div class="section-title">
+    <h2>لماذا تختار PEPO؟</h2>
+    <p>تجربة تسوق فاخرة مع أفضل الخدمات والجودة</p>
+</div>
+<section class="features">
+
+
+    <div class="feature-box">
+        <div class="feature-icon">🚚</div>
+        <h3>شحن مجاني</h3>
+        <p>شحن مجاني لجميع الطلبات فوق 100$</p>
+    </div>
+
+    <div class="feature-box">
+        <div class="feature-icon">🔒</div>
+        <h3>دفع آمن</h3>
+        <p>حماية كاملة لجميع عمليات الدفع الإلكتروني</p>
+    </div>
+
+    <div class="feature-box">
+        <div class="feature-icon">💎</div>
+        <h3>جودة فاخرة</h3>
+        <p>منتجات مختارة بعناية بأفضل الخامات</p>
+    </div>
+
+    <div class="feature-box">
+        <div class="feature-icon">🎧</div>
+        <h3>دعم 24/7</h3>
+        <p>فريق خدمة العملاء جاهز لمساعدتك دائماً</p>
+    </div>
+
+</section>
+<section class="testimonials">
+
+    <div class="section-title">
+        <h2>آراء عملائنا</h2>
+        <p>ماذا يقول عملاؤنا عن تجربة التسوق مع PEPO</p>
+    </div>
+
+    <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>
+                أفضل متجر تعاملت معه، الجودة ممتازة والتوصيل سريع جداً.
+            </p>
+            <h4>محمد علي</h4>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>
+                الملابس فاخرة والتغليف أنيق، سأعود للشراء مرة أخرى.
+            </p>
+            <h4>سارة أحمد</h4>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p>
+                تجربة راقية وخدمة عملاء ممتازة، أنصح الجميع بمتجر PEPO.
+            </p>
+            <h4>علي حسن</h4>
+        </div>
+
+    </div>
+
+</section>
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-logo">
+            <h2>PEPO</h2>
+            <p>متجر عصري يوفر أحدث الملابس والأحذية والحقائب بأفضل الأسعار.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>روابط سريعة</h3>
+            <ul>
+                <li><a href="#">الرئيسية</a></li>
+                <li><a href="#">الرجال</a></li>
+                <li><a href="#">النساء</a></li>
+                <li><a href="#">الأحذية</a></li>
+                <li><a href="#">الحقائب</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h3>تواصل معنا</h3>
+            <p>📧 info@pepo.com</p>
+            <p>📞 +964 770 000 0000</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 PEPO | جميع الحقوق محفوظة.</p>
+    </div>
+</footer>
+</body>
+
+</html>

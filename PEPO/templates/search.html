@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>البحث</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div style="text-align:center;margin-top:100px;">
+    <h2>البحث</h2>
+
+    <input type="text" placeholder="ابحث عن منتج..."
+    style="width:400px;padding:10px;">
+
+    <br><br>
+
+    <a href="{{ url_for('home') }}">العودة للرئيسية</a>
+</div>
+
+</body>
+</html>

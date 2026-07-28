@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سلة التسوق | PEPO</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <a href="/">PEPO</a>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="/">الرئيسية</a></li>
+        <li><a href="#">الرجال</a></li>
+        <li><a href="#">النساء</a></li>
+        <li><a href="#">الأحذية</a></li>
+        <li><a href="#">الحقائب</a></li>
+    </ul>
+</header>
+
+<section class="cart-page">
+    <h1>🛒 سلة التسوق</h1>
+
+    <div class="cart-empty">
+        <h2>السلة فارغة</h2>
+        <p>لم تقم بإضافة أي منتج بعد.</p>
+
+        <a href="/" class="btn">العودة للتسوق</a>
+    </div>
+</section>
+
+</body>
+</html>
